@@ -1,4 +1,5 @@
 Put your charts here, it should look something like this:
+your name
 
 assets/shared/data/your-song-name/
 ---- ./your-song-name-easy.json
